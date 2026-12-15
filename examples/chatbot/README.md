@@ -2,7 +2,7 @@
 
 We've built a simple console application that demonstrates how LaunchDarkly's Ruby AI SDK works.
 
-Below, you'll find the build procedure. For more comprehensive instructions, you can visit your [Quickstart page](https://docs.launchdarkly.com/home/ai-configs/quickstart) or the [Ruby reference guide](https://docs.launchdarkly.com/sdk/ai/ruby).
+Below, you'll find the build procedure. For more comprehensive instructions, you can visit your [Quickstart page](https://launchdarkly.com/docs/home/agentcontrol/quickstart?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=ruby_ai_sdk&utm_content=ruby_server_sdk_ai_readme) or the [Ruby reference guide](https://launchdarkly.com/docs/sdk/ai/ruby?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=ruby_ai_sdk&utm_content=ruby_server_sdk_ai_readme).
 
 This demo requires Ruby 3.1 or higher.
 
@@ -13,7 +13,7 @@ This repository includes examples for `OpenAI` and `Bedrock`. Depending on your 
 ### General setup
 
 1. Install the required dependencies with `bundle install` in the appropriate example directory.
-1. [Create an AI Config](https://launchdarkly.com/docs/home/ai-configs/create) using the key specified in the examples, or copy the key of an existing AI Config in your LaunchDarkly project that you want to use.
+1. [Create an AI Config](https://launchdarkly.com/docs/home/agentcontrol/create?utm_source=github&utm_medium=sdk_readme&utm_campaign=devrel&utm_term=ruby_ai_sdk&utm_content=ruby_server_sdk_ai_readme) using the key specified in the examples, or copy the key of an existing AI Config in your LaunchDarkly project that you want to use.
 1. Update the default model (`replace-with-your-model`) in the example file.
 1. Set the environment variable `LAUNCHDARKLY_SDK_KEY` to your LaunchDarkly SDK key and `LAUNCHDARKLY_AI_CONFIG_KEY` to the AI Config key; otherwise, an AI Config of `sample-ai-config` will be assumed.
 
